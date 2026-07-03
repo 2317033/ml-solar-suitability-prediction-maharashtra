@@ -41,12 +41,18 @@ To develop an intelligent Machine Learning-based system that predicts the most s
 ```bash
 ML-Based Regional Suitability Prediction for Solar Panel Installation in Maharashtra/
 │
+├── venv/
 ├── app.py
+├── README.md
 ├── solarinstallation.ipynb
-├── district_suitability.csv
-├── Maharashtra State Electricity Distribution Co. Ltd..csv
+├── district_suitability.xlsx
+├── Maharashtra State Electricity Distribution.xlsx
 ├── solar_sun.json
 ├── hYPPx-solar-hotspot-suitability-nbsp-.png
+├── dashboard_home.png
+├── regional_analysis.png
+├── suitability_map.png
+└── feasibility_calculator.png
 ```
 
 ---
@@ -121,25 +127,25 @@ The system provides:
 
 ---
 
-## 📂 Project Structure
+## 📷 Screenshots
 
-```bash
-ML-Based Regional Suitability Prediction for Solar Panel Installation in Maharashtra/
-│
-├── venv/
-├── app.py
-├── README.md
-├── solarinstallation.ipynb
-├── district_suitability.xlsx
-├── Maharashtra State Electricity Distribution.xlsx
-├── solar_sun.json
-├── hYPPx-solar-hotspot-suitability-nbsp-.png
-├── dashboard_home.png
-├── regional_analysis.png
-├── suitability_map.png
-└── feasibility_calculator.png
-```
+### Dashboard Home
 
+![Dashboard Home](./dashboard_home.png)
+
+### Regional Analysis
+
+![Regional Analysis](./regional_analysis.png)
+
+### Suitability Map
+
+![Suitability Map](./suitability_map.png)
+
+### Feasibility Calculator
+
+![Feasibility Calculator](./feasibility_calculator.png)
+
+---
 
 ## 🔍 Future Scope
 
